@@ -23,8 +23,9 @@ I build reliable AI, data and software systems that turn complex workflows into 
 | Automated report preparation | **2 hours → 30 minutes** |
 | Client AI-search citations | **+60% in two months** |
 | Client website clicks | **+80% in three months** |
+| Client booking rate | **+50% in two months** |
 
-## Featured work
+## Featured public work
 
 ### [Credit Assessment AI](https://github.com/Lukeyone/credit-assessment-ai)
 
@@ -50,32 +51,68 @@ Five-level VR block-based programming environment with a custom C# interpreter f
 
 `Unity` `C#` `OpenXR` `Custom Interpreter` `User Research`
 
-### Architectural Design Automation — confidential case study
+## Confidential commercial systems
 
-Built a Python and C# design-exploration application integrated with Revit and AutoCAD, automating object–material variation rendering and connecting production workflows through Azure, PostgreSQL, JavaScript and external APIs. Source remains private to protect client IP and infrastructure details.
+These repositories remain private because they contain client intellectual property, proprietary configurations, operational details or licensed platform dependencies. The public portfolio describes their architecture and my contribution without exposing restricted source.
+
+### Design Consulting — Architectural Design Automation
+
+Built Python and C# design-exploration software integrated with Revit and AutoCAD. The system automated object–material variation rendering and connected production workflows through Azure, PostgreSQL, JavaScript and external APIs.
 
 `Python` `C#` `Revit API` `AutoCAD` `Azure` `PostgreSQL`
+
+### Design Consulting — JP-PRO
+
+Developed a configurable C#/.NET Autodesk Vault Job Processor extension that responds to lifecycle transitions and creates controlled engineering deliverables including PDF, STEP, IGES, DXF and sheet-metal outputs. Rules, exporter settings, attachment behaviour, logging and notification routing are configured through XML.
+
+`C#` `.NET Framework` `Autodesk Vault` `Inventor` `AutoCAD` `XML`
+
+### SkyScale — AI Mentions Tracker
+
+Built a full-stack AI-search visibility proof of concept using Next.js, FastAPI, PostgreSQL and Vertex AI Gemini with Google Search Grounding. The system records brand mentions, ranks, sentiment, competitors and citations, then produces analytical dashboard rollups through a worker-oriented cloud architecture.
+
+`Next.js` `FastAPI` `PostgreSQL` `Vertex AI` `Docker` `Google Cloud`
+
+### SkyScale — Price Hunter Pro
+
+Built an Australian retail meta-search application that queries eBay, Google Shopping and retailer fallbacks in parallel, normalises provider data into a shared schema, removes simple duplicates, caches results and flags potential grey-market offers.
+
+`React` `TypeScript` `Node.js` `Express` `Puppeteer` `Firestore`
+
+### SkyScale — AI Visibility Website Platform
+
+Delivered a family of responsive React and TypeScript experiences covering SkyScale's company website, AEO/GEO services, audit packaging, client evidence, pricing, FAQs, structured metadata and conversion journeys. Also developed client website prototypes with mobile-first contact, trust and authority architecture.
+
+`React` `TypeScript` `Vite` `Tailwind CSS` `Framer Motion` `Schema.org`
+
+### SkyScale — HTML-to-PDF Reporting Utility
+
+Created a Puppeteer-based document generator that loads local or hosted HTML, waits for network and font completion, applies print-specific layout rules and exports each report section as a correctly paginated PDF page.
+
+`Node.js` `Puppeteer` `Chromium` `Print CSS` `PDF Automation`
 
 ## Experience
 
 **AI Consultant & Software Engineer — SkyScale**  
-AI agents, n8n automation, React/TypeScript delivery, search optimisation and client-facing systems.
+AI agents, n8n automation, full-stack product prototypes, AI-search measurement, conversion-focused websites and client delivery systems.
 
 **Software Engineer & Data Scientist — LIFTWOMEN Group**  
 Predictive modelling, ETL/ELT, analytics, assessment software and commercial data products.
 
 **Full-Stack Software Engineer — Design Consulting**  
-Desktop and cloud engineering automation across Revit, AutoCAD, Azure, PostgreSQL and .NET.
+Desktop, CAD and cloud engineering automation across Revit, AutoCAD, Autodesk Vault, Azure, PostgreSQL and .NET.
 
 ## Technical toolkit
 
-**Applied AI** — `LLM Applications` `Multimodal Workflows` `AI Agents` `Human-in-the-Loop Systems` `Evaluation`
+**Applied AI** — `LLM Applications` `Multimodal Workflows` `AI Agents` `Grounded Search` `Human-in-the-Loop Systems` `Evaluation`
 
 **Data and ML** — `Python` `SQL` `Pandas` `scikit-learn` `Snowflake` `Matillion` `Tableau` `PostgreSQL` `ETL/ELT`
 
-**Software** — `TypeScript` `React` `JavaScript` `C#` `.NET` `Flask` `REST APIs` `Testing` `Git` `CI/CD`
+**Software** — `TypeScript` `React` `Next.js` `JavaScript` `C#` `.NET` `FastAPI` `Flask` `Node.js` `REST APIs` `Testing` `Git` `CI/CD`
 
-**Cloud and automation** — `AWS` `Azure` `Vercel` `Docker` `n8n` `GitHub Actions`
+**Cloud and automation** — `AWS` `Azure` `Google Cloud` `Vercel` `Docker` `n8n` `GitHub Actions`
+
+**Engineering platforms** — `Autodesk Revit API` `Autodesk Vault` `Inventor` `AutoCAD` `Unity` `OpenXR`
 
 ## Education
 
@@ -88,6 +125,6 @@ Desktop and cloud engineering automation across Revit, AutoCAD, Azure, PostgreSQ
 
 ### Open to applied AI, data engineering and software engineering opportunities
 
-[**View the portfolio →**](https://lukeyone.github.io)
+[**View the complete portfolio →**](https://lukeyone.github.io)
 
 </div>

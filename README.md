@@ -18,6 +18,7 @@ I build reliable AI, data and software systems that turn complex workflows into 
 
 | Outcome | Result |
 |---|---:|
+| Cold-email prospect research and drafting | **Approximately 90% faster** |
 | Loan-assessment review time | **60 → 15 minutes** |
 | Crowdfunding programme success | **18% → 42%** |
 | Automated report preparation | **2 hours → 30 minutes** |
@@ -26,6 +27,12 @@ I build reliable AI, data and software systems that turn complex workflows into 
 | Client booking rate | **+50% in two months** |
 
 ## Featured public work
+
+### [LeadPulse](https://github.com/Lukeyone/Leadpulse)
+
+Privacy-first local lead-research application that compares Google results with ChatGPT and Gemini recommendations to identify businesses with an AI-visibility gap. It discovers public contact details, generates human-reviewable outreach drafts and exports structured research data, reducing the time required for cold-email prospect research and draft preparation by approximately **90%**. The security-hardened rewrite keeps API keys server-side, uses an in-memory browser workspace, blocks private-network requests during contact discovery and never sends email automatically.
+
+`Node.js` `OpenAI API` `Gemini API` `Serper.dev` `Lead Research` `Privacy Engineering`
 
 ### [Credit Assessment AI](https://github.com/Lukeyone/credit-assessment-ai)
 
@@ -94,7 +101,7 @@ Created a Puppeteer-based document generator that loads local or hosted HTML, wa
 ## Experience
 
 **AI Consultant & Software Engineer — SkyScale**  
-AI agents, n8n automation, full-stack product prototypes, AI-search measurement, conversion-focused websites and client delivery systems.
+AI agents, n8n automation, AI-search lead research, full-stack product prototypes, AI-search measurement, conversion-focused websites and client delivery systems.
 
 **Software Engineer & Data Scientist — LIFTWOMEN Group**  
 Predictive modelling, ETL/ELT, analytics, assessment software and commercial data products.

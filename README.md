@@ -2,12 +2,13 @@
 
 # Lachlan McDonald
 
-### Applied AI Engineer · Software Engineer · Data Scientist
+### Applied AI Engineer · Data Engineer · Software Engineer
 
-Building reliable AI applications, automation systems and data products that solve real business problems.
+**MDataSc (Distinction) · BE(Hons) · Brisbane, Australia**
 
-📍 Brisbane, Australia
-[LinkedIn](https://www.linkedin.com/in/lachlanmcdonaldtech) · [Email](mailto:lachornot@gmail.com)
+I build AI, data and software systems that turn complex workflows into faster, decision-ready processes with measurable business outcomes.
+
+[LinkedIn](https://www.linkedin.com/in/lachlanmcdonaldtech) · [Email](mailto:lachornot@gmail.com) · [Portfolio repositories](#featured-projects)
 
 </div>
 
@@ -15,145 +16,151 @@ Building reliable AI applications, automation systems and data products that sol
 
 ## About Me
 
-I am a software engineer and data scientist with more than three years of experience delivering production software, machine-learning systems and AI automation for commercial clients.
+I am a software engineer and data scientist with **3+ years of experience** delivering commercial software, machine-learning systems, data pipelines, AI automation and client-facing web products.
 
-My work sits at the intersection of:
+My work spans:
 
-* Applied AI and LLM applications
-* Software and API engineering
-* Data engineering and analytics
-* Business-process automation
-* Cloud deployment and production delivery
+- Applied AI, multimodal LLM applications and human-in-the-loop workflows
+- Data engineering, ETL/ELT, analytics and predictive modelling
+- Full-stack product and API development
+- AI-search optimisation, technical SEO, AEO and GEO
+- CAD, BIM and engineering-workflow automation
+- Cloud deployment, workflow automation and production delivery
 
-I focus on turning AI prototypes into useful systems with measurable outcomes, structured evaluation and human oversight.
+I focus on shipping useful systems, measuring their impact and documenting their limitations honestly.
 
 ## Selected Impact
 
-| Project outcome                            |                      Result |
-| ------------------------------------------ | --------------------------: |
-| Reduced document-review time               | **60 minutes → 15 minutes** |
-| Improved crowdfunding project success rate |               **18% → 42%** |
-| Reduced automated reporting workload       |    **2 hours → 30 minutes** |
-| Increased client AI-search citations       |       **60% in two months** |
-| Increased client website clicks            |     **80% in three months** |
+| Outcome | Result |
+|---|---:|
+| Reduced loan-assessment time | **60 minutes → 15 minutes (75%)** |
+| Increased crowdfunding project success | **18% → 42% (2.3×)** |
+| Reduced report-generation time | **2 hours → 30 minutes (75%)** |
+| Increased client AI citations | **60% in two months** |
+| Increased client website clicks | **80% in three months** |
+| Increased client booking rate | **50% in two months** |
+| Reduced architectural visualisation time | **Estimated 10%** |
 
 ## Featured Projects
 
-### Loan Review Intelligence
+### [Credit Assessment AI](https://github.com/Lukeyone/credit-assessment-ai)
 
-> A multimodal document-analysis system that reviews loan documents, identifies anomalies and produces decision-ready summaries for human reviewers.
+Built an AI-assisted credit-assessment workflow for document intake, bank-statement anomaly detection and review-ready summaries. The original client system reduced assessment time from approximately **60 minutes to 15 minutes per application**. The public repository is a privacy-first React/TypeScript demonstration of document completeness, serviceability calculations and explainable risk indicators.
 
-**Highlights**
-
-* Processes large and disorganised financial documents
-* Extracts structured application information
-* Flags anomalies and missing evidence
-* Produces source-grounded reviewer summaries
-* Supports human review and decision-making
-* Reduced processing time from approximately 60 minutes to 15 minutes
-
-**Technologies:** Python, multimodal LLM APIs, structured outputs, document processing and workflow automation
-
-**Status:** A portfolio-safe version using synthetic financial documents is under development.
+`Multimodal LLMs` `Python` `React` `TypeScript` `Financial Workflow Design`
 
 ---
 
-### Grant Matching Engine
+### [Crowdfunding Success Predictor](https://github.com/Lukeyone/crowdfunding-success-predictor)
 
-> An AI-powered grant-discovery system that identifies relevant funding opportunities for women-led businesses.
+Developed a founder-facing decision-support product combining a logistic-regression probability model with a **17-question, 170-point readiness assessment**. The original model used **136 campaign records and 41 engineered features**; internal evaluation recorded **93% accuracy, 91% precision and 89% recall**. The wider programme increased project success from **18% to 42%**.
 
-**Highlights**
-
-* Collects and normalises grant information
-* Matches opportunities against business requirements
-* Presents relevant eligibility and funding information
-* Was integrated into LIFTWOMEN's member ecosystem
-
-**Technologies:** Python, web data extraction, APIs, data pipelines and AI-assisted matching
-
-**Status:** A public demonstration version is planned.
+`Python` `scikit-learn` `Flask` `Pandas` `Feature Engineering`
 
 ---
 
-### Crowdfunding Risk Platform
+### [Revit Design Exploration & Batch Renderer](https://github.com/Lukeyone/RevitAPI)
 
-> A machine-learning system developed to predict crowdfunding outcomes and support campaign decision-making.
+Built a roughly **4,000-line Python/pyRevit prototype** with a custom WPF/XAML interface for generating every valid material, object, view and design-option combination. The tool automated Revit transactions, PNG/FBX export and JSON scene metadata, became a commercial product and reduced visualisation workflow time by an estimated **10%**. It later provided the foundation for a C# implementation.
 
-**Highlights**
+`Python` `C#` `pyRevit` `Autodesk Revit API` `WPF/XAML`
 
-* Trained using data from several hundred campaigns
-* Compared multiple predictive algorithms
-* Tuned to minimise false-positive predictions of campaign success
-* Achieved reported results of 93% accuracy, 91% precision and 89% recall
-* Supported a programme in which project success rates increased from 18% to 42%
+---
 
-**Technologies:** Python, machine learning, feature engineering, model evaluation and statistical analysis
+### [CubeCoder VR](https://github.com/Lukeyone/VR-Block-Based-Programming-Environment-Thesis)
 
-**Status:** A reproducible public case study is under development.
+Engineered a five-level VR programming game with a custom C# interpreter for sequencing, conditionals, loops and reusable functions. Designed and ran a controlled study with **31 university students**; the visual-effects group improved by **4.53 points** versus **1.23 points** in the control group (**p = 0.0947**, exploratory).
+
+`Unity` `C#` `OpenXR` `VR Interaction` `Experimental Research`
+
+---
+
+### [Australian Supermarket Duopoly Analysis](https://github.com/Lukeyone/australian-supermarket-duopoly-analysis)
+
+Completed a Deakin Master of Data Science project analysing **120,222 transaction rows**, **22,942 item names**, **2,431 brands**, **15 categories**, **8 locations** and **213 purchase dates**. Delivered the final Colab notebook and visualisation report within the wider DiscountMate product, using SQL and Pandas for cleaning, validation and temporal feature engineering.
+
+`Python` `SQL` `Pandas` `Jupyter` `Airflow` `Spark` `PostgreSQL`
+
+---
+
+### [Grant Search Finder](https://github.com/Lukeyone/findafund-pro)
+
+Built and shipped an AI-assisted grant-discovery product for women founders. The system generates search terms, crawls funding sources, extracts structured grant data, detects duplicates and expired opportunities, tracks crawler progress and supports authentication, favourites, filtering and administrative publication controls. It was integrated into LIFTWOMEN's Liftable member ecosystem.
+
+`React` `TypeScript` `Supabase` `OpenAI API` `Google Search` `Edge Functions`
+
+## Additional Engineering Projects
+
+### [AI Mentions Tracker](https://github.com/Lukeyone/AI-Mentions-Tracker-POC)
+
+Full-stack POC for measuring whether grounded AI-search answers mention, rank and cite a brand. Includes Gemini search grounding, structured mention judging, PostgreSQL audit data, analytical rollups and a Next.js dashboard architecture.
+
+`Next.js` `FastAPI` `PostgreSQL` `Vertex AI` `Docker` `GCP`
+
+### [Price Hunter Pro](https://github.com/Lukeyone/price-hunter-pro)
+
+Australian retail meta-search POC that aggregates eBay, Google Shopping and retailer scraping through fault-tolerant parallel requests, normalises results, removes duplicates, flags potential grey-market offers and caches searches in Firestore.
+
+`React` `Node.js` `Express` `eBay API` `SerpAPI` `Puppeteer` `Firestore`
+
+### [JP-PRO](https://github.com/Lukeyone/JP-Pro)
+
+C#/.NET Autodesk Vault Job Processor extension for automatically generating PDF, STEP, IGES, DXF and other engineering deliverables from document lifecycle transitions.
+
+`C#` `.NET` `Autodesk Vault` `Inventor` `AutoCAD` `XML`
+
+## Professional Experience
+
+### SkyScale — AI Consultant & Software Engineer
+
+- Led website strategy, development and optimisation that increased a client's **AI citations by 60%**, website clicks by **80%** and booking rate by **50%**.
+- Rebuilt and launched approximately **one website per week** using React/TypeScript, WordPress, Vercel and GitHub workflows.
+- Built AI agents and n8n workflows that reduced report generation from **two hours to 30 minutes**.
+- Prototyped AI visibility and retail-search products using Next.js, FastAPI, PostgreSQL, Node.js and external APIs.
+
+### LIFTWOMEN Group — Software Engineer & Data Scientist
+
+- Built predictive systems, ETL/ELT workflows, dashboards and project-assessment software using campaign data from several hundred records.
+- Developed the crowdfunding predictor and Grant Search Finder products.
+- Produced dozens of reports and strategic playbooks used in leadership decisions and sold as commercial subscription products.
+
+### Design Consulting — Full Stack Software Engineer
+
+- Built the Revit design-exploration and batch-rendering product and contributed to JP-PRO's Autodesk Vault automation.
+- Integrated Revit, AutoCAD, Inventor, Autodesk Vault, Azure, PostgreSQL and external APIs into engineering workflows.
 
 ## Technical Skills
 
-### Applied AI
+**AI and Machine Learning**  
+`LLM Applications` `Multimodal AI` `AI Agents` `Prompt Engineering` `scikit-learn` `Predictive Modelling` `Feature Engineering` `Model Evaluation`
 
-`LLM Applications` `Multimodal AI` `AI Agents` `Prompt Engineering`
-`Anomaly Detection` `Human-in-the-Loop Workflows` `AI Evaluation`
+**Data Engineering and Analytics**  
+`Python` `SQL` `Snowflake` `Matillion` `PostgreSQL` `Tableau` `ETL/ELT` `Pandas` `Airflow` `Spark`
 
-### Software Engineering
+**Software Engineering**  
+`TypeScript` `C#` `JavaScript` `React` `Next.js` `FastAPI` `Flask` `.NET` `REST APIs` `Testing` `Git` `CI/CD`
 
-`Python` `TypeScript` `JavaScript` `C#` `React` `.NET`
-`REST APIs` `Testing` `Git` `CI/CD`
-
-### Data and Machine Learning
-
-`SQL` `PostgreSQL` `Snowflake` `Matillion` `Tableau`
-`ETL Pipelines` `Data Validation` `Predictive Modelling` `Feature Engineering`
-
-### Cloud and Automation
-
-`AWS` `Azure` `Vercel` `n8n` `GitHub Actions`
-
-## What I Am Building Now
-
-I am currently developing public, reproducible Applied AI projects that demonstrate:
-
-* Multimodal document intelligence
-* AI-agent evaluation and regression testing
-* Human-in-the-loop decision workflows
-* Data ingestion and retrieval pipelines
-* Production monitoring, latency and cost control
-* Reliable API and cloud deployment
-
-## Engineering Principles
-
-I aim to build AI systems that are:
-
-* **Useful:** connected to a genuine user or business problem
-* **Measurable:** evaluated against explicit baselines and test cases
-* **Reliable:** designed for failures, retries and changing inputs
-* **Traceable:** able to explain where important conclusions originated
-* **Maintainable:** tested, documented and structured for continued development
-* **Responsible:** designed with privacy, security and human oversight in mind
+**Cloud, Automation and Platforms**  
+`AWS` `Azure` `GCP` `Vercel` `Docker` `n8n` `Supabase` `Autodesk Revit API` `Autodesk Vault` `Unity` `OpenXR`
 
 ## Education
 
-**Master of Data Science — Distinction**
+**Master of Data Science — Distinction**  
 Deakin University
 
-**Bachelor of Software Engineering (Honours)**
+**Bachelor of Software Engineering (Honours)**  
 The University of Queensland
 
 ## Languages
 
-* English — Native
-* Mandarin Chinese — HSK 5, professional working proficiency
+- English — Native
+- Mandarin Chinese — **HSK 5**, professional working proficiency
 
 ---
 
 <div align="center">
 
-### Let's Connect
-
-I am interested in Applied AI, AI engineering, machine learning engineering and software-engineering opportunities.
+### Open to Applied AI, Data Engineering and Software Engineering opportunities
 
 [LinkedIn](https://www.linkedin.com/in/lachlanmcdonaldtech) · [Email](mailto:lachornot@gmail.com)
 

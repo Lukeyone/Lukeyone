@@ -18,7 +18,7 @@ I build reliable AI, data and software systems that turn complex workflows into 
 
 | Outcome | Result |
 |---|---:|
-| Cold-email prospect research and drafting | **Approximately 90% faster** |
+| Email prospect research and drafting | **Approximately 90% faster** |
 | Loan-assessment review time | **60 → 15 minutes** |
 | Crowdfunding programme success | **18% → 42%** |
 | Automated report preparation | **2 hours → 30 minutes** |

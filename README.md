@@ -8,7 +8,7 @@
 
 I build reliable AI, data and software systems that turn complex workflows into faster, decision-ready processes.
 
-[**Portfolio**](https://lukeyone.github.io) · [LinkedIn](https://www.linkedin.com/in/lachlanmcdonaldtech) · [Email](mailto:lachornot@gmail.com)
+[**Portfolio**](https://lukeyone.github.io) · [LinkedIn](https://www.linkedin.com/in/lachlanmcdonaldtech) · [Email](mailto:lachlanmcdonald2000@gmail.com)
 
 </div>
 
@@ -26,7 +26,13 @@ I build reliable AI, data and software systems that turn complex workflows into 
 | Client website clicks | **+80% in three months** |
 | Client booking rate | **+50% in two months** |
 
-## Featured public work
+## Featured work
+
+### [Assess Swift AI](https://lukeyone.github.io/assess-swift-case-study.html) (private, case study)
+
+Lending-assessment platform hardened around sensitive-document handling: private upload quarantine, file validation, malware scanning, cross-user database and storage isolation, lifecycle reconciliation and fail-closed policy controls, with human review kept for every decision. Cut document review from **60 to 15 minutes**. The [Credit Assessment AI](https://github.com/Lukeyone/credit-assessment-ai) repository below is its public, credential-free workflow demo.
+
+`React` `TypeScript` `Supabase` `Deno` `PostgreSQL` `Security`
 
 ### [LeadPulse](https://github.com/Lukeyone/Leadpulse)
 
@@ -58,9 +64,20 @@ Five-level VR block-based programming environment with a custom C# interpreter f
 
 `Unity` `C#` `OpenXR` `Custom Interpreter` `User Research`
 
+## Research
+
+- **[Peak Phosphorus, Food Security and Geopolitics](https://lukeyone.github.io/phosphorus-research.html)**: a 25-page systems analysis of phosphate geology, fertiliser supply chains and geopolitical risk.
+- **[Machine-learning studies](https://lukeyone.github.io/ml-research.html)**: custom PyTorch CNNs and domain shift, GPT-2 fine-tuning (in-domain perplexity 24.55 → 10.14), microclimate sensor clustering and Australian food classification.
+
 ## Confidential commercial systems
 
 These repositories remain private because they contain client intellectual property, proprietary configurations, operational details or licensed platform dependencies. The public portfolio describes their architecture and my contribution without exposing restricted source.
+
+### Team 400 — Event Organiser
+
+AI operations agent that runs the admin behind paid training events: it turns new Stripe purchases into attendee records, tax invoices, welcome and pre-event emails, drafts inbox replies for human review and sends a morning digest of anything that needs a person. Runs hourly behind a dry-run guard and automated tests.
+
+`Python` `Claude` `Stripe` `Microsoft Graph` `Automation`
 
 ### Design Consulting — Architectural Design Automation
 

@@ -26,7 +26,7 @@ I build reliable AI, data and software systems that turn complex workflows into 
 | Client website clicks | **+80% in three months** |
 | Client booking rate | **+50% in two months** |
 
-## Featured public work
+## Featured work
 
 ### [Assess Swift AI](https://lukeyone.github.io/assess-swift-case-study.html) (private, case study)
 
